@@ -21,7 +21,7 @@
 
 I'm a Computer Science undergraduate at **Sardar Vallabhbhai National Institute of Technology (NIT Surat)**, building production-grade, AI-integrated full-stack systems — from explainable document-intelligence engines to on-premises fraud-detection platforms for banking. I care about shipping software that is **secure, scalable, and genuinely intelligent**, not just AI-flavored.
 
-- 🌟 Building **[Pramana](https://github.com/jake-thomas1/Pramana-Latest)** — my flagship project: an explainable, hallucination-aware multimodal RAG engine for high-stakes document QA, shipped as an MCP server
+- 🌟 Building **[Pramana](https://github.com/jake-thomas1/Pramana)** — my flagship project: an explainable, hallucination-aware multimodal RAG engine for high-stakes document QA, shipped as an MCP server
 - 🏆 Built **TerraShield**, an AI-powered property loan fraud detection platform for the **Canara Bank HackAIthon**, securing **2nd place among 5,500+ teams** and a **₹3 lakh prize**.
 - 🧠 Deep interest in applied LLMs, retrieval-augmented generation, document forensics, and secure system design
 - 🌱 Currently sharpening skills in **agentic protocols (MCP)**, **hybrid retrieval systems**, and **containerized ML deployment**
@@ -78,8 +78,7 @@ A hallucination-aware RAG chatbot built for documents where being *wrong* isn't 
 
 `Python` `FastAPI` `Next.js` `Google Gemini` `NVIDIA` `Mistral AI` `FAISS` `RAPTOR` `MCP` `Docker`
 
-[![View Repo](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jake-thomas1/Pramana-Latest)
-[![Live MCP Server](https://img.shields.io/badge/Live_MCP_Server-0EA5E9?style=for-the-badge&logo=lightning&logoColor=white)](https://pramana.fastmcp.app/mcp)
+[![View Repo](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jake-thomas1/Pramana)
 
 </td>
 </tr>
