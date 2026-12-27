@@ -23,7 +23,8 @@
 I'm a Computer Science undergraduate at **Sardar Vallabhbhai National Institute of Technology (NIT Surat)**. I build full-stack and AI systems that can show their evidence: answers that cite the page, loan files checked for forgery, and payment code tested against a gateway that misbehaves.
 
 - **Building** [ChaosPay](https://github.com/jake-thomas1/chaospay), a payment gateway that fails on purpose
-- **Leading** the technical team at [Nexus](https://www.nexus-svnit.in/), the CSE departmental cell, and coordinating **CDC** for the CSE department
+- **Tech Lead** at [Nexus](https://www.nexus-svnit.in/), the CSE departmental cell
+- **CDC Coordinator** for the CSE department, SVNIT Surat
 - **Exploring** tool-calling agents, hybrid retrieval, and event-driven backends
 - **Open to** software, backend and AI internships
 
