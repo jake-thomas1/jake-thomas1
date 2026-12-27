@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:1E3A8A&height=220&section=header&text=Jake%20Thomas%20Mathew&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20%7C%20AI%2FML%20Engineer&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://github.com/jake-thomas1">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&repeat=true&width=1000&height=80&lines=Building+Pramana+%7C+Explainable+AI+for+Documents;Full-Stack+Developer+%7C+AI%2FML+Engineer;2nd+of+5%2C500%2B+Teams+%40+Canara+Bank+HackAIthon;CSE+Undergraduate+%40+NIT+Surat" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&repeat=true&width=1000&height=80&lines=Pramana+%7C+Explainable+AI+for+Documents;Full-Stack+Developer+%7C+AI%2FML+Engineer;2nd+of+5%2C500%2B+Teams+%40+Canara+Bank+HackAIthon;CSE+Undergraduate+%40+NIT+Surat" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -22,7 +22,7 @@
 
 I'm a Computer Science undergraduate at **Sardar Vallabhbhai National Institute of Technology (NIT Surat)**. I build full-stack and AI systems that can show their evidence: answers that cite the page, loan files checked for forgery, and payment code tested against a gateway that misbehaves.
 
-- **Building** [Pramana](https://github.com/jake-thomas1/Pramana), a document assistant that cites its sources, and ChaosPay, a payment gateway that fails on purpose
+- **Building** [ChaosPay](https://github.com/jake-thomas1/chaospay), a payment gateway that fails on purpose
 - **Leading** the technical team at [Nexus](https://www.nexus-svnit.in/), the CSE departmental cell, and coordinating **CDC** for the CSE department
 - **Exploring** tool-calling agents, hybrid retrieval, and event-driven backends
 - **Open to** software, backend and AI internships
@@ -114,7 +114,7 @@ A self-hosted fake gateway that finds double-charge and lost-payment bugs before
 
 `Python` `FastAPI` `PostgreSQL` `Docker` `Pytest` `Hypothesis`
 
-[![See the demo](https://img.shields.io/badge/See_the_demo-1E3A8A?style=for-the-badge)](https://jake-thomas-portfolio.vercel.app/#chaos)
+[![See the demo](https://img.shields.io/badge/See_the_demo-1E3A8A?style=for-the-badge)](https://jake-thomas-portfolio.vercel.app/#chaos) [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jake-thomas1/chaospay)
 
 </td>
 </tr>
